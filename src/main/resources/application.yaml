@@ -2,11 +2,11 @@ spring:
   application:
     name: checking-account
   profiles:
-    active: ${APP_ENV}
+    active: ${APP_ENV:dev}
 
   config:
     import:
-      - "configserver:${CONFIG_SERVER_URL}"
+      - "configserver:http://config-server.service.internal"
   cloud:
     config:
       profile: ${spring.profiles.active}
