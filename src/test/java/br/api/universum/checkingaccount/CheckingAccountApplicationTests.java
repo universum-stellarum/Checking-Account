@@ -1,4 +1,4 @@
-package br.app.coeur.checkingaccount;
+package br.api.universum.checkingaccount;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
